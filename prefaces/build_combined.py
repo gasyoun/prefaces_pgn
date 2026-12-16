@@ -10,8 +10,12 @@ LANGS = {
 }
 def split(text):  # drop opening YAML block + first H1; return (meta, body)
     meta={}; L=text.splitlines(); i=0
-    if L and L[0].strip()=='---':
+    # Repository date stamps are not part of the page YAML.
+    if L and L[0].startswith('_Created: ') and L[0].endswith('_'):
         i=1
+    while i<len(L) and not L[i].strip(): i+=1
+    if i<len(L) and L[i].strip()=='---':
+        i+=1
         while i<len(L) and L[i].strip()!='---':
             m=re.match(r'\s*([A-Za-z_]+):\s*(.*)$', L[i])
             if m: meta[m.group(1)]=m.group(2).strip()
@@ -22,7 +26,8 @@ def split(text):  # drop opening YAML block + first H1; return (meta, body)
     while i<len(L) and not L[i].strip(): i+=1
     return meta, '\n'.join(L[i:]).rstrip()
 def slug(s):
-    s=re.sub(r'[^\w\s-]','',s.lower(),flags=re.UNICODE); return re.sub(r'\s+','-',s.strip())
+    # GitHub replaces both spaces around the removed em dash.
+    return re.sub(r'[^\w -]', '', s.strip().lower()).replace(' ', '-')
 pages = sorted(glob.glob(os.path.join(HERE, f'{CODE}pref[0-9][0-9].md')))
 for lang,(suf,outname,title,pw,srcw) in LANGS.items():
     out=[f'# {title}\n', f'Per-page files: `{CODE}prefNN{suf}`. Index: [README.md](README.md).\n', '## Contents\n']

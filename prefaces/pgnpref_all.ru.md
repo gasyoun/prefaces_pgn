@@ -6,16 +6,16 @@ Per-page files: `pgnprefNN.ru.md`. Index: [README.md](https://github.com/gasyoun
 
 ## Contents
 
-- [Страница 01 — Title (vol. 1)](#страница-01-title-vol-1)
-- [Страница 02 — Dedication (vol. 1)](#страница-02-dedication-vol-1)
-- [Страница 03 — Foreword, 1 (vol. 1)](#страница-03-foreword-1-vol-1)
-- [Страница 04 — Foreword, 2 (vol. 1)](#страница-04-foreword-2-vol-1)
-- [Страница 05 — Foreword, 3 (vol. 1)](#страница-05-foreword-3-vol-1)
-- [Страница 06 — Contents, 1 (vol. 1)](#страница-06-contents-1-vol-1)
-- [Страница 07 — Contents, 2 (vol. 1)](#страница-07-contents-2-vol-1)
-- [Страница 08 — Preface, 1 (vol. 1)](#страница-08-preface-1-vol-1)
-- [Страница 09 — Preface, 2 (vol. 1)](#страница-09-preface-2-vol-1)
-- [Страница 10 — Preface, 3 (vol. 1)](#страница-10-preface-3-vol-1)
+- [Страница 01 — Title (vol. 1)](#страница-01--title-vol-1)
+- [Страница 02 — Dedication (vol. 1)](#страница-02--dedication-vol-1)
+- [Страница 03 — Foreword, 1 (vol. 1)](#страница-03--foreword-1-vol-1)
+- [Страница 04 — Foreword, 2 (vol. 1)](#страница-04--foreword-2-vol-1)
+- [Страница 05 — Foreword, 3 (vol. 1)](#страница-05--foreword-3-vol-1)
+- [Страница 06 — Contents, 1 (vol. 1)](#страница-06--contents-1-vol-1)
+- [Страница 07 — Contents, 2 (vol. 1)](#страница-07--contents-2-vol-1)
+- [Страница 08 — Preface, 1 (vol. 1)](#страница-08--preface-1-vol-1)
+- [Страница 09 — Preface, 2 (vol. 1)](#страница-09--preface-2-vol-1)
+- [Страница 10 — Preface, 3 (vol. 1)](#страница-10--preface-3-vol-1)
 
 ---
 

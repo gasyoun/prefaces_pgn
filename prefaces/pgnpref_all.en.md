@@ -6,16 +6,16 @@ Per-page files: `pgnprefNN.md`. Index: [README.md](https://github.com/gasyoun/pr
 
 ## Contents
 
-- [Page 01 — Title (vol. 1)](#page-01-title-vol-1)
-- [Page 02 — Dedication (vol. 1)](#page-02-dedication-vol-1)
-- [Page 03 — Foreword, 1 (vol. 1)](#page-03-foreword-1-vol-1)
-- [Page 04 — Foreword, 2 (vol. 1)](#page-04-foreword-2-vol-1)
-- [Page 05 — Foreword, 3 (vol. 1)](#page-05-foreword-3-vol-1)
-- [Page 06 — Contents, 1 (vol. 1)](#page-06-contents-1-vol-1)
-- [Page 07 — Contents, 2 (vol. 1)](#page-07-contents-2-vol-1)
-- [Page 08 — Preface, 1 (vol. 1)](#page-08-preface-1-vol-1)
-- [Page 09 — Preface, 2 (vol. 1)](#page-09-preface-2-vol-1)
-- [Page 10 — Preface, 3 (vol. 1)](#page-10-preface-3-vol-1)
+- [Page 01 — Title (vol. 1)](#page-01--title-vol-1)
+- [Page 02 — Dedication (vol. 1)](#page-02--dedication-vol-1)
+- [Page 03 — Foreword, 1 (vol. 1)](#page-03--foreword-1-vol-1)
+- [Page 04 — Foreword, 2 (vol. 1)](#page-04--foreword-2-vol-1)
+- [Page 05 — Foreword, 3 (vol. 1)](#page-05--foreword-3-vol-1)
+- [Page 06 — Contents, 1 (vol. 1)](#page-06--contents-1-vol-1)
+- [Page 07 — Contents, 2 (vol. 1)](#page-07--contents-2-vol-1)
+- [Page 08 — Preface, 1 (vol. 1)](#page-08--preface-1-vol-1)
+- [Page 09 — Preface, 2 (vol. 1)](#page-09--preface-2-vol-1)
+- [Page 10 — Preface, 3 (vol. 1)](#page-10--preface-3-vol-1)
 
 ---
 
