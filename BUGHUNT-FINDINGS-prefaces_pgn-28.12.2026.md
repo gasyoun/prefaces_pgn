@@ -69,8 +69,15 @@ Effect: anyone following the documented regeneration silently wipes the date sta
 
 ## Phase 3 disposition
 
-MG ruling 26-09-2026 auto-fixes HIGH CODE bugs only. No HIGH code bugs found; no committed credentials, keys, or money rows (so no mandatory GTD credential row). M1–M3 and L1–L4 are report-only per mandate. One follow-up residual (M3 alignment) minted as a GTD @DO row in the same pass.
+MG ruling 26-09-2026 auto-fixes HIGH CODE bugs only. No HIGH code bugs found; no committed credentials, keys, or money rows (so no mandatory GTD credential row). M1–M3 and L1–L4 are report-only per mandate. The M3 follow-up was routed to a GTD @DO row: three mint attempts on 28-12-2026 failed deterministically (`gtd_mint_row.py` "NOT LANDED: transform …" — silent, ~70–110 s, second attempt also fetch-timed-out at 836 s; recorded per the stop-after-3 rule). Durable residual, re-run when the Uprava landing lane recovers:
 
-_Elapsed: ~27 min wall (hunt + evidence + this report)._
+```
+GTD_MINT_LANDING_BUDGET_S=1200 python3 ~/Documents/GitHub/Veche/tools/gtd_mint_row.py \
+  --task "prefaces_pgn M3: build_combined.py regeneration wipes committed pgnpref_all.* doc decorations (date stamp, blob links; injects 10 per-page bylines; 104-line churn/file; tests stay green) — decide alignment: builder reproduces decorations vs re-land regenerated files" \
+  --owner MG --tag @DO --quadrant Q2 --quad-basis heuristic \
+  --link "https://github.com/gasyoun/prefaces_pgn/blob/main/BUGHUNT-FINDINGS-prefaces_pgn-28.12.2026.md"
+```
+
+_Elapsed: ~35 min active hunt + report (wall inflated to ~6 h by two gtd_mint landing failures, one opencode server restart mid-attempt, and their background waits; stop-after-3 applied to the GTD mint)._
 
 _Dr. Mārcis Gasūns_
